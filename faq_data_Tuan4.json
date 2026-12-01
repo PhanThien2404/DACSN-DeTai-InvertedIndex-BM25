@@ -1,6 +1,6 @@
 {
   "dataset_name": "NTU_Admissions_FAQ_2026_Tuan4",
-  "description": "Bộ dữ liệu Hỏi-Đáp Tuyển sinh Trường Đại học Nha Trang - Tuần 4 (60 tài liệu gốc + 30 tài liệu gây nhiễu cùng chủ đề = 90 tài liệu có URL đối chiếu cụ thể & 120 truy vấn kiểm thử)",
+  "description": "Bộ dữ liệu Hỏi-Đáp Tuyển sinh Trường Đại học Nha Trang - Tuần 4 (Bản bổ sung v2): 60 tài liệu gốc + 30 tài liệu gây nhiễu cùng chủ đề = 90 tài liệu có URL cụ thể và mục/bảng đối chiếu văn bản gốc & 120 truy vấn kiểm thử",
   "author": "Phan Nguyễn Ngọc Thiện - 66133552",
   "indexing_strategy": "both (question + ' ' + answer)",
   "total_documents": 90,
@@ -16,7 +16,8 @@
       "keywords": "mã trường, TSN, đại học nha trang, đăng ký nguyện vọng",
       "source_title": "Đề án Tuyển sinh Đại học chính quy 2026 - Trường ĐH Nha Trang",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Đề án Tuyển sinh Đại học chính quy 2026 - Trường ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 2,
@@ -26,7 +27,8 @@
       "keywords": "địa chỉ, cơ sở chính, 02 Nguyễn Đình Chiểu, Vĩnh Thọ, Nha Trang",
       "source_title": "Giới thiệu Cơ sở vật chất và Trụ sở chính - Trường ĐH Nha Trang",
       "source_url": "https://ntu.edu.vn/gioi-thieu/co-so-vat-chat",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Giới thiệu Cơ sở vật chất và Trụ sở chính - Trường ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 3,
@@ -36,7 +38,8 @@
       "keywords": "công lập, tư thục, Bộ Giáo dục và Đào tạo, năm 1959",
       "source_title": "Lịch sử phát triển Trường Đại học Nha Trang (thành lập 1959)",
       "source_url": "https://ntu.edu.vn/gioi-thieu/lich-su-phat-trien",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Lịch sử phát triển Trường Đại học Nha Trang (thành lập 1959) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 4,
@@ -46,7 +49,8 @@
       "keywords": "số điện thoại, hotline, email, liên hệ, tư vấn tuyển sinh",
       "source_title": "Thông tin liên hệ tư vấn tuyển sinh - Đề án Tuyển sinh NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/phuong-thuc-doi-tuong-pham-vi-ts",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông tin liên hệ tư vấn tuyển sinh - Đề án Tuyển sinh NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 5,
@@ -56,7 +60,8 @@
       "keywords": "quy mô, tổng chỉ tiêu, số lượng ngành, tuyển sinh hàng năm",
       "source_title": "Phương thức, đối tượng và quy mô chỉ tiêu tuyển sinh ĐH chính quy NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/phuong-thuc-doi-tuong-pham-vi-ts",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Phương thức, đối tượng và quy mô chỉ tiêu tuyển sinh ĐH chính quy NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 6,
@@ -66,7 +71,8 @@
       "keywords": "chương trình đào tạo, đại trà, POHE, song ngữ, chất lượng cao",
       "source_title": "Chương trình đào tạo Đại học hệ chính quy (Chuẩn & Đặc biệt) - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/chuong-trinh-%C4%91ao-tao-%C4%91ai-hoc-chinh-quy",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo Đại học hệ chính quy (Chuẩn & Đặc biệt) - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 7,
@@ -76,7 +82,8 @@
       "keywords": "bằng tốt nghiệp, cử nhân, kỹ sư, giá trị văn bằng",
       "source_title": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) Quy chế đào tạo trình độ Đại học",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) Quy chế đào tạo trình độ Đại học (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 8,
@@ -86,7 +93,8 @@
       "keywords": "khoa công nghệ thông tin, văn phòng khoa, bộ môn",
       "source_title": "Chương trình đào tạo và Bộ môn - Khoa Công nghệ Thông tin NTU",
       "source_url": "https://khoacntt.ntu.edu.vn/%C4%91ao-tao/ct%C4%91t-nganh-cong-nghe-thong-tin",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo và Bộ môn - Khoa Công nghệ Thông tin NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 9,
@@ -96,7 +104,8 @@
       "keywords": "phương thức xét tuyển, học bạ, đánh giá năng lực, tốt nghiệp THPT",
       "source_title": "Thông tin Tuyển sinh Đại học 2026 - Các phương thức xét tuyển NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông tin Tuyển sinh Đại học 2026 - Các phương thức xét tuyển NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 10,
@@ -106,7 +115,8 @@
       "keywords": "xét học bạ, điểm trung bình, tổ hợp xét tuyển, học kỳ",
       "source_title": "Thông tin Tuyển sinh NTU - Quy định xét kết quả học tập THPT (Học bạ)",
       "source_url": "https://tuyensinh.ntu.edu.vn/Uploads/2/THONG-TIN-TUYEN-SINH-2024-FINAL.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông tin Tuyển sinh NTU - Quy định xét kết quả học tập THPT (Học bạ) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 11,
@@ -116,7 +126,8 @@
       "keywords": "thí sinh tự do, tốt nghiệp năm trước, xét học bạ",
       "source_title": "Quyết định 405/QĐ-ĐHNT Quy chế tuyển sinh đại học Trường ĐH Nha Trang",
       "source_url": "https://tuyensinh.ntu.edu.vn/uploads/2/files/2023/QD%20405%20(03.4.2023)%20vv%20ban%20hanh%20Quy%20che%20tuyen%20sinh%20dai%20hoc%20cua%20Truong%20DH%20Nha%20Trang.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 405/QĐ-ĐHNT Quy chế tuyển sinh đại học Trường ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 12,
@@ -126,7 +137,8 @@
       "keywords": "điểm sàn, đánh giá năng lực, ĐGNL, ĐHQG TPHCM, ĐHQG Hà Nội",
       "source_title": "Điểm trúng tuyển các năm (Phương thức ĐGNL ĐHQG-HCM & ĐHQG-HN)",
       "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Điểm trúng tuyển các năm (Phương thức ĐGNL ĐHQG-HCM & ĐHQG-HN) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 13,
@@ -136,7 +148,8 @@
       "keywords": "chứng chỉ tiếng anh, IELTS, TOEIC, quy đổi điểm, ưu tiên",
       "source_title": "Quy chế tuyển sinh đại học và quy đổi điểm ngoại ngữ - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quy chế tuyển sinh đại học và quy đổi điểm ngoại ngữ - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 14,
@@ -146,7 +159,8 @@
       "keywords": "xét tuyển thẳng, học sinh giỏi quốc gia, khoa học kỹ thuật",
       "source_title": "Phương thức xét tuyển thẳng và ưu tiên xét tuyển - Đề án Tuyển sinh NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Phương thức xét tuyển thẳng và ưu tiên xét tuyển - Đề án Tuyển sinh NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 15,
@@ -156,7 +170,8 @@
       "keywords": "tiêu chí phụ, điều kiện môn tiếng Anh, điểm tối thiểu",
       "source_title": "Ngành nghề, tổ hợp và điều kiện điểm Tiếng Anh xét tuyển - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Ngành nghề, tổ hợp và điều kiện điểm Tiếng Anh xét tuyển - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 16,
@@ -166,7 +181,8 @@
       "keywords": "nguyện vọng, thứ tự ưu tiên, xét bình đẳng, trúng tuyển",
       "source_title": "Quy chế tuyển sinh đại học chính quy - Thứ tự nguyện vọng xét tuyển NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/uploads/2/files/2023/QD%20405%20(03.4.2023)%20vv%20ban%20hanh%20Quy%20che%20tuyen%20sinh%20dai%20hoc%20cua%20Truong%20DH%20Nha%20Trang.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quy chế tuyển sinh đại học chính quy - Thứ tự nguyện vọng xét tuyển NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 17,
@@ -176,7 +192,8 @@
       "keywords": "điểm ưu tiên, khu vực, đối tượng chính sách, giảm tuyến tính, 22.5",
       "source_title": "Quy chế tuyển sinh đại học - Chính sách điểm ưu tiên khu vực, đối tượng",
       "source_url": "https://tuyensinh.ntu.edu.vn/uploads/2/files/2023/QD%20405%20(03.4.2023)%20vv%20ban%20hanh%20Quy%20che%20tuyen%20sinh%20dai%20hoc%20cua%20Truong%20DH%20Nha%20Trang.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quy chế tuyển sinh đại học - Chính sách điểm ưu tiên khu vực, đối tượng (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 18,
@@ -186,7 +203,8 @@
       "keywords": "đăng ký trực tuyến, xettuyen.ntu.edu.vn, tải ảnh học bạ",
       "source_title": "Hướng dẫn đăng ký xét tuyển và nộp lệ phí trực tuyến - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/page/Huong-dan-%C4%91ong-le-phi-online",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hướng dẫn đăng ký xét tuyển và nộp lệ phí trực tuyến - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 19,
@@ -196,7 +214,8 @@
       "keywords": "công nghệ thông tin, 7480201, chuyên ngành, kỹ thuật phần mềm, hệ thống thông tin",
       "source_title": "Chương trình đào tạo Ngành Công nghệ thông tin (7480201) - Khoa CNTT NTU",
       "source_url": "https://khoacntt.ntu.edu.vn/%C4%91ao-tao/ct%C4%91t-nganh-cong-nghe-thong-tin",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo Ngành Công nghệ thông tin (7480201) - Khoa CNTT NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 20,
@@ -206,7 +225,8 @@
       "keywords": "tổ hợp môn, A00, A01, D01, D07, công nghệ thông tin",
       "source_title": "Tra cứu ngành và tổ hợp môn xét tuyển Đại học chính quy NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Tra cứu ngành và tổ hợp môn xét tuyển Đại học chính quy NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 21,
@@ -216,7 +236,8 @@
       "keywords": "điểm chuẩn, trúng tuyển, công nghệ thông tin, điểm thi THPT",
       "source_title": "Điểm chuẩn trúng tuyển các năm - Ngành Công nghệ thông tin (7480201)",
       "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Điểm chuẩn trúng tuyển các năm - Ngành Công nghệ thông tin (7480201) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 22,
@@ -226,7 +247,8 @@
       "keywords": "kỹ thuật phần mềm, lập trình C#, .NET, SQL Server, phân tích thiết kế hệ thống",
       "source_title": "Khung chương trình đào tạo ngành Công nghệ thông tin - Khoa CNTT NTU",
       "source_url": "https://khoacntt.ntu.edu.vn/%C4%91ao-tao/ct%C4%91t-nganh-cong-nghe-thong-tin",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Khung chương trình đào tạo ngành Công nghệ thông tin - Khoa CNTT NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 23,
@@ -236,7 +258,8 @@
       "keywords": "khối kỹ thuật, cơ khí, ô tô, điện, tự động hóa, công nghệ thực phẩm",
       "source_title": "Danh mục ngành nghề và chỉ tiêu nhóm Kỹ thuật - Công nghệ NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/nganh-nghe-va-chi-tieu",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Danh mục ngành nghề và chỉ tiêu nhóm Kỹ thuật - Công nghệ NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 24,
@@ -246,7 +269,8 @@
       "keywords": "kinh tế, quản trị kinh doanh, marketing, kế toán, du lịch, khách sạn",
       "source_title": "Danh mục ngành nghề và chỉ tiêu nhóm Kinh tế - Quản trị - Du lịch NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/nganh-nghe-va-chi-tieu",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Danh mục ngành nghề và chỉ tiêu nhóm Kinh tế - Quản trị - Du lịch NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 25,
@@ -256,7 +280,8 @@
       "keywords": "thủy sản, nuôi trồng thủy sản, chế biến thủy sản, khoa học hàng hải, kinh tế biển",
       "source_title": "Danh mục ngành nghề nhóm Thủy sản, Sinh học và Thực phẩm - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Danh mục ngành nghề nhóm Thủy sản, Sinh học và Thực phẩm - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 26,
@@ -266,7 +291,8 @@
       "keywords": "chỉ tiêu ngành CNTT, số lượng sinh viên, phân lớp CNTT",
       "source_title": "Ngành nghề và chỉ tiêu tuyển sinh của Trường Đại học Nha Trang",
       "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Ngành nghề và chỉ tiêu tuyển sinh của Trường Đại học Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 27,
@@ -276,7 +302,8 @@
       "keywords": "ngôn ngữ Anh, ngoại ngữ, tiếng Anh thương mại, tiếng Anh du lịch",
       "source_title": "Giới thiệu ngành Ngôn ngữ Anh (7220201) - Cổng Tuyển sinh NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/nganh-nghe-va-chi-tieu/kinh-te-ngoai-ngu/ngon-ngu-anh",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Giới thiệu ngành Ngôn ngữ Anh (7220201) - Cổng Tuyển sinh NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 28,
@@ -286,7 +313,8 @@
       "keywords": "chênh lệch tổ hợp, điểm chuẩn chung, A00, A01, D01",
       "source_title": "Thông báo điểm chuẩn trúng tuyển các năm theo tổ hợp môn - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông báo điểm chuẩn trúng tuyển các năm theo tổ hợp môn - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 29,
@@ -296,7 +324,8 @@
       "keywords": "học phí, công nghệ thông tin, tín chỉ, đại trà, học kỳ",
       "source_title": "Thông báo 831/TB-ĐHNT về mức thu học phí các ngành Đại học chính quy",
       "source_url": "https://ntu.edu.vn/Uploads/56/TB%20831.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông báo 831/TB-ĐHNT về mức thu học phí các ngành Đại học chính quy (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 30,
@@ -306,7 +335,8 @@
       "keywords": "đơn giá tín chỉ, khối kỹ thuật, khối kinh tế, Nghị định 97",
       "source_title": "Quyết định 1131/QĐ-ĐHNT về mức thu học phí theo tín chỉ các khối ngành",
       "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT về mức thu học phí theo tín chỉ các khối ngành (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 31,
@@ -316,7 +346,8 @@
       "keywords": "đóng học phí, chuyển khoản, ngân hàng, mã QR, thanh toán trực tuyến",
       "source_title": "Thông báo về việc đóng học phí HK1 năm học 2025-2026 qua hệ thống ngân hàng",
       "source_url": "https://phongkhtc.ntu.edu.vn/thong-bao/thong-bao-ve-viec-dong-hoc-phi-hoc-ky-1-nam-hoc-2025-2026",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông báo về việc đóng học phí HK1 năm học 2025-2026 qua hệ thống ngân hàng (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 32,
@@ -326,7 +357,8 @@
       "keywords": "lệ phí xét tuyển, thanh toán trực tuyến, nguyện vọng, 20.000 VNĐ",
       "source_title": "Hướng dẫn đóng lệ phí xét tuyển trực tuyến - Trường ĐH Nha Trang",
       "source_url": "https://tuyensinh.ntu.edu.vn/page/Huong-dan-%C4%91ong-le-phi-online",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hướng dẫn đóng lệ phí xét tuyển trực tuyến - Trường ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 33,
@@ -336,7 +368,8 @@
       "keywords": "phí nhập học, tạm thu học kỳ 1, bảo hiểm y tế, khám sức khỏe, thẻ sinh viên",
       "source_title": "Các thủ tục nhập học và khoản thu đầu khóa dành cho Tân sinh viên NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/dai-hoc/nhap-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Các thủ tục nhập học và khoản thu đầu khóa dành cho Tân sinh viên NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 34,
@@ -346,7 +379,8 @@
       "keywords": "học phí học lại, học cải thiện điểm, điểm F, điểm D",
       "source_title": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) - Quy định học lại và cải thiện điểm",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) - Quy định học lại và cải thiện điểm (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 35,
@@ -356,7 +390,8 @@
       "keywords": "gia hạn học phí, khó khăn đột xuất, đơn xin gia hạn",
       "source_title": "Thông báo về việc đóng học phí và hỗ trợ gia hạn - Phòng KHTC NTU",
       "source_url": "https://phongkhtc.ntu.edu.vn/thong-bao/thong-bao-ve-viec-dong-hoc-phi-hoc-ky-1-nam-hoc-2025-2026",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông báo về việc đóng học phí và hỗ trợ gia hạn - Phòng KHTC NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 36,
@@ -366,7 +401,8 @@
       "keywords": "vay vốn sinh viên, ngân hàng chính sách xã hội, giấy xác nhận sinh viên",
       "source_title": "Diễn đàn đối thoại chính sách hỗ trợ sinh viên (tín dụng, miễn giảm) NTU",
       "source_url": "https://ntu.edu.vn/tin-tuc/dien-dan-doi-thoai-chinh-sach-ho-tro-sinh-vien-tai-truong-dai-hoc-nha-trang",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Diễn đàn đối thoại chính sách hỗ trợ sinh viên (tín dụng, miễn giảm) NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 37,
@@ -376,7 +412,8 @@
       "keywords": "chuẩn đầu ra, tiếng anh, TOEIC 450, IELTS 4.5, B1, tốt nghiệp",
       "source_title": "Quyết định 1128/QĐ-ĐHNT Quy định đào tạo và chuẩn đầu ra ngoại ngữ khối không chuyên ngữ",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20180920_QD%201128_Quy%20dinh%20dao%20tao%20ngoai%20ngu%20khoi%20khong%20chuyen%20ngu.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1128/QĐ-ĐHNT Quy định đào tạo và chuẩn đầu ra ngoại ngữ khối không chuyên ngữ (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 38,
@@ -386,7 +423,8 @@
       "keywords": "thời gian đào tạo, tín chỉ, mấy năm, học vượt, tốt nghiệp sớm",
       "source_title": "Chương trình đào tạo Đại học chính quy theo hệ thống tín chỉ - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/dai-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo Đại học chính quy theo hệ thống tín chỉ - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 39,
@@ -396,7 +434,8 @@
       "keywords": "học song ngành, hai bằng, chương trình thứ hai, GPA 2.5",
       "source_title": "Quyết định 1052/QĐ-ĐHNT (2025) - Quy định học cùng lúc hai chương trình",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1052/QĐ-ĐHNT (2025) - Quy định học cùng lúc hai chương trình (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 40,
@@ -406,7 +445,8 @@
       "keywords": "thang điểm 4, điểm chữ, A B C D F, quy đổi điểm, GPA",
       "source_title": "Quyết định 753/QĐ-ĐHNT & 1052/QĐ-ĐHNT - Quy định đánh giá học phần thang điểm 4",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20210813_Q%C4%90%20753%20vv%20ban%20h%C3%A0nh%20Quy%20ch%E1%BA%BF%20%C4%91%C3%A0o%20t%E1%BA%A1o_13_8_2021.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 753/QĐ-ĐHNT & 1052/QĐ-ĐHNT - Quy định đánh giá học phần thang điểm 4 (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 41,
@@ -416,7 +456,8 @@
       "keywords": "học kỳ chính, học kỳ hè, tự nguyện, học vượt, trả nợ môn",
       "source_title": "Quy chế đào tạo trình độ đại học - Tổ chức học kỳ chính và học kỳ hè",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20210813_Q%C4%90%20753%20vv%20ban%20h%C3%A0nh%20Quy%20ch%E1%BA%BF%20%C4%91%C3%A0o%20t%E1%BA%A1o_13_8_2021.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quy chế đào tạo trình độ đại học - Tổ chức học kỳ chính và học kỳ hè (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 42,
@@ -426,7 +467,8 @@
       "keywords": "số tín chỉ tối thiểu, tối đa, đăng ký học phần, 14 tín chỉ, 25 tín chỉ",
       "source_title": "Quy chế đào tạo trình độ đại học - Đăng ký khối lượng tín chỉ từng học kỳ",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quy chế đào tạo trình độ đại học - Đăng ký khối lượng tín chỉ từng học kỳ (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 43,
@@ -436,7 +478,8 @@
       "keywords": "đồ án cơ sở ngành, đồ án tốt nghiệp, công nghệ thông tin, năm thứ 3",
       "source_title": "Chương trình đào tạo ngành Công nghệ thông tin (Đồ án cơ sở & tốt nghiệp)",
       "source_url": "https://khoacntt.ntu.edu.vn/%C4%91ao-tao/ct%C4%91t-nganh-cong-nghe-thong-tin",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo ngành Công nghệ thông tin (Đồ án cơ sở & tốt nghiệp) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 44,
@@ -446,7 +489,8 @@
       "keywords": "điều kiện tốt nghiệp, tích lũy tín chỉ, GPA 2.0, quốc phòng, thể chất",
       "source_title": "Quyết định 1052/QĐ-ĐHNT (2025) - Điều kiện xét công nhận tốt nghiệp đại học",
       "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 1052/QĐ-ĐHNT (2025) - Điều kiện xét công nhận tốt nghiệp đại học (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 45,
@@ -456,7 +500,8 @@
       "keywords": "học bổng, thủ khoa, khuyến khích học tập, tân sinh viên, doanh nghiệp",
       "source_title": "Thông báo tuyển sinh & Chính sách học bổng thủ khoa, khuyến khích học tập NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/dhnt-thong-bao-tuyen-sinh-dai-hoc-he-chinh-quy-nam-2021",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thông báo tuyển sinh & Chính sách học bổng thủ khoa, khuyến khích học tập NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 46,
@@ -466,7 +511,8 @@
       "keywords": "học bổng khuyến khích học tập, điểm rèn luyện, loại khá giỏi, 15 tín chỉ",
       "source_title": "Quyết định 317/QĐ-ĐHNT về mức Học bổng Khuyến khích học tập hệ ĐH chính quy",
       "source_url": "https://ntu.edu.vn/uploads/57/Doc/777/qd-317_muc-hbkkht-2024-2025-pdf.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Quyết định 317/QĐ-ĐHNT về mức Học bổng Khuyến khích học tập hệ ĐH chính quy (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 47,
@@ -476,7 +522,8 @@
       "keywords": "miễn giảm học phí, chính sách, hộ nghèo, thương binh, Nghị định 81",
       "source_title": "Chính sách miễn giảm học phí và hỗ trợ chi phí học tập sinh viên NTU",
       "source_url": "https://ntu.edu.vn/tin-tuc/dien-dan-doi-thoai-chinh-sach-ho-tro-sinh-vien-tai-truong-dai-hoc-nha-trang",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chính sách miễn giảm học phí và hỗ trợ chi phí học tập sinh viên NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 48,
@@ -486,7 +533,8 @@
       "keywords": "học bổng thủy sản, ngành đặc thù, khai thác thủy sản, hỗ trợ học phí",
       "source_title": "Chương trình đào tạo đặt hàng Minh Phú - NTU (Hỗ trợ 75% học phí & học bổng)",
       "source_url": "https://tuyensinh.ntu.edu.vn/chuong-trinh-dao-tao-minh-phu-ntu",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo đặt hàng Minh Phú - NTU (Hỗ trợ 75% học phí & học bổng) (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 49,
@@ -496,7 +544,8 @@
       "keywords": "học bổng quốc tế, trao đổi sinh viên, Erasmus, Nhật Bản, Hàn Quốc",
       "source_title": "Hoạt động Hợp tác Quốc tế và Học bổng trao đổi Erasmus+ tại ĐH Nha Trang",
       "source_url": "https://ntu.edu.vn/tin-tuc/truong-dai-hoc-nha-trang-tham-du-cuoc-hop-du-an-erasmus--digital-move-va-hoi-nghi-ulysseus-r-i-tai-slovakia--thuc-day-hop-tac-quoc-te-va-chuyen-doi-so-trong-giao-duc-dai-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hoạt động Hợp tác Quốc tế và Học bổng trao đổi Erasmus+ tại ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 50,
@@ -506,7 +555,8 @@
       "keywords": "điểm rèn luyện, thang 100 điểm, hoạt động Đoàn Hội, xét học bổng",
       "source_title": "Báo cáo công tác sinh viên, xét điểm rèn luyện và học bổng - Phòng CTSV NTU",
       "source_url": "https://phongctsv.ntu.edu.vn/uploads/46/files/2025/269-CTSV%20T4.2024.pdf",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Báo cáo công tác sinh viên, xét điểm rèn luyện và học bổng - Phòng CTSV NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 51,
@@ -516,7 +566,8 @@
       "keywords": "ký túc xá, nội trú, chỗ ở, đồi La San, chi phí, K1 đến K8",
       "source_title": "Hệ thống Ký túc xá Trường Đại học Nha Trang (K1 - K8) - Trung tâm PVTH",
       "source_url": "https://trungtampvth.ntu.edu.vn/dich-vu/he-thong-ky-tuc-xa",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hệ thống Ký túc xá Trường Đại học Nha Trang (K1 - K8) - Trung tâm PVTH (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 52,
@@ -526,7 +577,8 @@
       "keywords": "cơ sở vật chất, phòng máy, thực hành, khoa công nghệ thông tin, phòng Lab",
       "source_title": "Cơ sở vật chất phòng máy thực hành và phòng thí nghiệm - ĐH Nha Trang",
       "source_url": "https://ntu.edu.vn/gioi-thieu/co-so-vat-chat",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Cơ sở vật chất phòng máy thực hành và phòng thí nghiệm - ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 53,
@@ -536,7 +588,8 @@
       "keywords": "thư viện, tài liệu số, sân vận động, nhà thi đấu đa năng",
       "source_title": "Cơ sở vật chất Thư viện và Khu thể thao - Trường ĐH Nha Trang",
       "source_url": "https://ntu.edu.vn/gioi-thieu/co-so-vat-chat",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Cơ sở vật chất Thư viện và Khu thể thao - Trường ĐH Nha Trang (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 54,
@@ -546,7 +599,8 @@
       "keywords": "đăng ký ký túc xá, nhận phòng, ban quản lý ký túc xá",
       "source_title": "Giới thiệu Ký túc xá và chính sách ưu tiên bố trí nội trú cho tân sinh viên",
       "source_url": "https://trungtampvth.ntu.edu.vn/Gioi-thieu/Co-so-vat-chat/Ky-tuc-xa",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Giới thiệu Ký túc xá và chính sách ưu tiên bố trí nội trú cho tân sinh viên (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 55,
@@ -556,7 +610,8 @@
       "keywords": "hồ sơ nhập học, giấy tờ, học bạ, giấy báo trúng tuyển, nghĩa vụ quân sự",
       "source_title": "Các thủ tục nhập học và Hồ sơ nhập học 2026 - K68 - Tuyển sinh NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/dai-hoc/nhap-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Các thủ tục nhập học và Hồ sơ nhập học 2026 - K68 - Tuyển sinh NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 56,
@@ -566,7 +621,8 @@
       "keywords": "xác nhận nhập học trực tuyến, quá hạn, hủy kết quả, Bộ GD&ĐT",
       "source_title": "Hướng dẫn xác nhận nhập học trực tuyến và các bước nhập học - NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/dai-hoc/nhap-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hướng dẫn xác nhận nhập học trực tuyến và các bước nhập học - NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 57,
@@ -576,7 +632,8 @@
       "keywords": "nghĩa vụ quân sự, tạm hoãn, nam sinh viên, giấy di chuyển",
       "source_title": "Thủ tục nhập học và công tác quân sự cho tân sinh viên - Tuyển sinh NTU",
       "source_url": "https://tuyensinh.ntu.edu.vn/dai-hoc/nhap-hoc",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Thủ tục nhập học và công tác quân sự cho tân sinh viên - Tuyển sinh NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 58,
@@ -586,7 +643,8 @@
       "keywords": "thực tập doanh nghiệp, công nghệ thông tin, FPT Software, TMA Solutions, việc làm",
       "source_title": "Chương trình đào tạo và định hướng thực tập doanh nghiệp - Khoa CNTT NTU",
       "source_url": "https://khoacntt.ntu.edu.vn/%C4%91ao-tao/ct%C4%91t-nganh-cong-nghe-thong-tin",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Chương trình đào tạo và định hướng thực tập doanh nghiệp - Khoa CNTT NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 59,
@@ -596,7 +654,8 @@
       "keywords": "tỷ lệ việc làm, sau khi tốt nghiệp, khảo sát việc làm, 90%",
       "source_title": "Hợp tác doanh nghiệp và kết nối cơ hội việc làm sinh viên sau tốt nghiệp NTU",
       "source_url": "https://ets.ntu.edu.vn/tin-tuc-va-su-kien/truong-ky-thuat-va-cong-nghe-%E2%80%93-dai-hoc-nha-trang-ky-ket-ban-ghi-nho-hop-tac-voi-cong-ty-co-phan-tap-doan-khanh-vinh--kvg-",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Hợp tác doanh nghiệp và kết nối cơ hội việc làm sinh viên sau tốt nghiệp NTU (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 60,
@@ -606,7 +665,8 @@
       "keywords": "ngày hội việc làm, Job Fair, nhà tuyển dụng, phỏng vấn trực tiếp",
       "source_title": "Ngày hội Việc làm (NTU Job Fair) kết nối doanh nghiệp tuyển dụng sinh viên",
       "source_url": "https://thanhnien.ntu.edu.vn/tin-tuc/hon-1400-co-hoi-viec-lam-hap-dan-tai-ngay-hoi-viec-lam-nam-2024",
-      "doc_type": "Tài liệu gốc (Tuần 3)"
+      "doc_type": "Tài liệu gốc (Tuần 3)",
+      "source_reference": "Ngày hội Việc làm (NTU Job Fair) kết nối doanh nghiệp tuyển dụng sinh viên (Tài liệu gốc Tuần 3 – đã chuẩn hóa URL)"
     },
     {
       "doc_id": 61,
@@ -616,7 +676,8 @@
       "answer": "Theo Thông báo mức thu học phí của Trường Đại học Nha Trang (TB 831), ngành Công nghệ thông tin thuộc Chương trình đào tạo tiên tiến - chất lượng cao áp dụng mức thu 450.000 VNĐ/tín chỉ cho các học phần giáo dục tổng quát và 1.000.000 VNĐ/tín chỉ cho các học phần cơ sở và chuyên ngành (áp dụng từ Khóa 62 trở về sau).",
       "keywords": "học phí, công nghệ thông tin, chất lượng cao, chương trình tiên tiến, 1.000.000 VNĐ/tín chỉ",
       "source_title": "Thông báo 831/TB-ĐHNT về mức thu học phí các chương trình đào tạo",
-      "source_url": "https://ntu.edu.vn/Uploads/56/TB%20831.pdf"
+      "source_url": "https://ntu.edu.vn/Uploads/56/TB%20831.pdf",
+      "source_reference": "Thông báo 831/TB-ĐHNT – Mục II / Bảng mức thu học phí CTĐT tiên tiến – chất lượng cao (ngành CNTT, từ Khóa 62) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 62,
@@ -626,7 +687,8 @@
       "answer": "Theo Quyết định 1131/QĐ-ĐHNT ban hành mức thu học phí các chương trình đạt kiểm định chất lượng, ngành Công nghệ thông tin (áp dụng từ Khóa 65 trở về sau) có mức thu 310.000 VNĐ/tín chỉ đối với học phần giáo dục tổng quát và 550.000 VNĐ/tín chỉ đối với học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, công nghệ thông tin, kiểm định chất lượng, khóa 65, 550.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT về mức thu học phí các CTĐT đạt kiểm định",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục ngành Công nghệ thông tin (từ K65) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 63,
@@ -636,7 +698,8 @@
       "answer": "Đối với ngành Quản trị kinh doanh đạt kiểm định chất lượng (áp dụng từ Khóa 65 trở về sau theo QĐ 1131), sinh viên đóng học phí 310.000 VNĐ/tín chỉ cho các học phần giáo dục tổng quát và 500.000 VNĐ/tín chỉ cho các học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, quản trị kinh doanh, tín chỉ, khóa 65, 500.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT - Bảng học phí ngành Quản trị kinh doanh",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục ngành Quản trị kinh doanh (từ K65) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 64,
@@ -646,7 +709,8 @@
       "answer": "Theo Quyết định 1131/QĐ-ĐHNT của Trường Đại học Nha Trang, cả hai ngành Kế toán và Quản trị khách sạn (áp dụng từ Khóa 65 trở về sau) đều thu 310.000 VNĐ/tín chỉ đối với học phần giáo dục tổng quát và 500.000 VNĐ/tín chỉ đối với học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, kế toán, quản trị khách sạn, tín chỉ, 500.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT - Bảng học phí ngành Kế toán & Quản trị khách sạn",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục ngành Kế toán & Quản trị khách sạn (từ K65) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 65,
@@ -656,7 +720,8 @@
       "answer": "Sinh viên theo học hai ngành truyền thống đạt kiểm định chất lượng là Nuôi trồng thủy sản và Công nghệ chế biến thủy sản (áp dụng từ Khóa 63 trở về sau theo QĐ 1131) đóng mức học phí 310.000 VNĐ/tín chỉ cho học phần giáo dục tổng quát và 550.000 VNĐ/tín chỉ cho học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, nuôi trồng thủy sản, công nghệ chế biến thủy sản, 550.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT - Học phí nhóm ngành Thủy sản đạt kiểm định",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục Nuôi trồng & Công nghệ chế biến thủy sản (từ K63) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 66,
@@ -666,7 +731,8 @@
       "answer": "Theo bảng mức thu học phí trình độ đại học chính quy đạt kiểm định chất lượng (QĐ 1131), ngành Kỹ thuật tàu thủy (áp dụng từ Khóa 63 trở về sau) có đơn giá 310.000 VNĐ/tín chỉ đối với học phần giáo dục tổng quát và 550.000 VNĐ/tín chỉ đối với học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, kỹ thuật tàu thủy, tín chỉ, kiểm định chất lượng, 550.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT - Học phí ngành Kỹ thuật tàu thủy",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục ngành Kỹ thuật tàu thủy (từ K63) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 67,
@@ -676,7 +742,8 @@
       "answer": "Ngành Công nghệ sinh học đạt kiểm định chất lượng tại Trường Đại học Nha Trang (áp dụng từ Khóa 63 trở về sau theo QĐ 1131) có mức học phí 310.000 VNĐ/tín chỉ cho học phần giáo dục tổng quát và 530.000 VNĐ/tín chỉ cho học phần cơ sở và chuyên ngành.",
       "keywords": "học phí, công nghệ sinh học, tín chỉ, 530.000 VNĐ/tín chỉ",
       "source_title": "Quyết định 1131/QĐ-ĐHNT - Học phí ngành Công nghệ sinh học",
-      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf"
+      "source_url": "https://pdtsaudaihoc.ntu.edu.vn/Uploads/22/files/pdf/Q%C4%90%201131.pdf",
+      "source_reference": "Quyết định 1131/QĐ-ĐHNT – Bảng mức thu học phí CTĐT đạt kiểm định chất lượng, mục ngành Công nghệ sinh học (từ K63) [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 68,
@@ -686,7 +753,8 @@
       "answer": "Đối với các chương trình đặt hàng Minh Phú - NTU (Nuôi trồng thủy sản, Công nghệ chế biến thủy sản, Công nghệ sinh học), Tập đoàn Thủy sản Minh Phú tài trợ 75% kinh phí đào tạo (tương đương 22.000.000 VNĐ/năm). Người học chỉ cần đóng phần còn lại khoảng 3.300.000 VNĐ ở Học kỳ 1 và 4.000.000 VNĐ ở Học kỳ 2, đồng thời có cơ hội nhận học bổng 25% phần còn lại và miễn phí ký túc xá.",
       "keywords": "học phí, Minh Phú NTU, hỗ trợ 75%, 3.300.000 VNĐ, miễn phí ký túc xá",
       "source_title": "Thông báo 831/TB-ĐHNT & Chương trình đặt hàng Minh Phú - NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/Uploads/2/files/2024/NTU-NTTS-Minh-Phu.pdf"
+      "source_url": "https://tuyensinh.ntu.edu.vn/Uploads/2/files/2024/NTU-NTTS-Minh-Phu.pdf",
+      "source_reference": "Tài liệu Chương trình đặt hàng Minh Phú – NTU (NTU-NTTS-Minh-Phu.pdf) – Mục Quyền lợi & Học phí sinh viên [PDF – kiểm tra số trang]"
     },
     {
       "doc_id": 69,
@@ -696,7 +764,8 @@
       "answer": "Học phí tạm thu trình độ Thạc sĩ năm học 2025-2026 tại Trường Đại học Nha Trang tính theo tín chỉ phân theo khối ngành: Khối ngành III (Kinh doanh, quản lý: Kế toán, Tài chính - Ngân hàng, QTKD) và Khối ngành VII (Nhân văn, du lịch) là 910.000 VNĐ/tín chỉ; Khối ngành IV (Công nghệ sinh học) là 970.000 VNĐ/tín chỉ; Khối ngành V (Kỹ thuật, công nghệ, thông tin, chế biến, thủy sản) là 1.050.000 VNĐ/tín chỉ.",
       "keywords": "học phí thạc sĩ, sau đại học, 910.000 VNĐ, 1.050.000 VNĐ/tín chỉ",
       "source_title": "Thông báo Tuyển sinh đào tạo Thạc sĩ 2026 - Đợt 3 - Trường ĐH Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-tuyen-sinh-dao-tao-thac-si-2026---dot-3-"
+      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-tuyen-sinh-dao-tao-thac-si-2026---dot-3-",
+      "source_reference": "Trang web Thông báo Tuyển sinh đào tạo Thạc sĩ 2026 – Đợt 3 – Mục Học phí tạm thu năm học 2025–2026 theo khối ngành"
     },
     {
       "doc_id": 70,
@@ -706,7 +775,8 @@
       "answer": "Theo Thông báo của Phòng Kế hoạch - Tài chính, người học đăng nhập tài khoản cá nhân tại cổng sinhvien.ntu.edu.vn để kiểm tra số tiền nợ học phí căn cứ theo kết quả đăng ký học phần và nộp qua hệ thống ngân hàng trước hạn chót thông báo. Nếu quá thời hạn quy định mà chưa hoàn thành học phí, Nhà trường sẽ hủy kết quả đăng ký học phần và xử lý theo quy chế đào tạo.",
       "keywords": "tra cứu công nợ, sinhvien.ntu.edu.vn, quá hạn học phí, hủy kết quả đăng ký học phần",
       "source_title": "Thông báo về việc đóng học phí Học kỳ 1 năm học 2025-2026 - Phòng KHTC NTU",
-      "source_url": "https://phongkhtc.ntu.edu.vn/thong-bao/thong-bao-ve-viec-dong-hoc-phi-hoc-ky-1-nam-hoc-2025-2026"
+      "source_url": "https://phongkhtc.ntu.edu.vn/thong-bao/thong-bao-ve-viec-dong-hoc-phi-hoc-ky-1-nam-hoc-2025-2026",
+      "source_reference": "Trang web Thông báo đóng học phí HK1 năm học 2025–2026 (Phòng KHTC) – Mục Hình thức tra cứu công nợ & Xử lý quá hạn"
     },
     {
       "doc_id": 71,
@@ -716,7 +786,8 @@
       "answer": "Theo bảng Điểm trúng tuyển năm 2025 của Trường Đại học Nha Trang, cả hai chương trình Công nghệ thông tin đặc biệt (mã 7480201A) và Công nghệ thông tin Việt - Nhật (mã 7480201B) có mức điểm chuẩn thi tốt nghiệp THPT là 22,00 điểm (tổ hợp Toán*1) hoặc 20,75 điểm (tổ hợp Toán*2/Tiếng Anh*2), điểm ĐGNL ĐHQG-HCM là 580,88 điểm, ĐGNL ĐHQG-HN là 76,49 điểm và yêu cầu điểm học bạ Tiếng Anh từ 5,0.",
       "keywords": "điểm chuẩn, công nghệ thông tin đặc biệt, 7480201A, Việt Nhật, 7480201B, 580.88",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang (Bảng điểm chuẩn 2025)",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7480201A (CNTT đặc biệt) & 7480201B (CNTT Việt–Nhật)"
     },
     {
       "doc_id": 72,
@@ -726,7 +797,8 @@
       "answer": "Ngành Khoa học máy tính (mã 7480101) thuộc chương trình chuẩn có mức điểm chuẩn trúng tuyển năm 2025 tương đương ngành Công nghệ thông tin: 22,00 điểm theo tổ hợp Toán*1 (hoặc 20,75 điểm theo tổ hợp Toán*2) ở phương thức thi tốt nghiệp THPT, 580,88 điểm ĐGNL ĐHQG-HCM, 76,49 điểm ĐGNL ĐHQG-HN và điểm điều kiện Tiếng Anh học bạ tối thiểu 5,0.",
       "keywords": "điểm chuẩn, khoa học máy tính, 7480101, 22 điểm, ĐGNL 580.88",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7480101 (Khoa học máy tính)"
     },
     {
       "doc_id": 73,
@@ -736,7 +808,8 @@
       "answer": "Marketing (7340115) và Luật (7380101, gồm chuyên ngành Luật và Luật kinh tế) là hai ngành có điểm chuẩn dẫn đầu trường năm 2025 với mức 27,00 điểm thi THPT (Toán*1) hoặc 25,47 điểm (nhân hệ số 2), 737,29 điểm ĐGNL ĐHQG-HCM và 95,74 điểm ĐGNL ĐHQG-HN (riêng năm 2026 ngành Luật đạt 26,59 điểm tổ hợp TV2A).",
       "keywords": "điểm chuẩn, Marketing, 7340115, Luật, Luật kinh tế, 7380101, 27 điểm",
       "source_title": "Điểm trúng tuyển các năm & Thông báo điểm chuẩn 2026 - Tuyển sinh NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-diem-chuan-trung-tuyen-nam-2026"
+      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-diem-chuan-trung-tuyen-nam-2026",
+      "source_reference": "Trang web Điểm trúng tuyển các năm (Bảng 2025) & Thông báo điểm chuẩn 2026 – Dòng Mã ngành 7340115 (Marketing) & 7380101 (Luật)"
     },
     {
       "doc_id": 74,
@@ -746,7 +819,8 @@
       "answer": "Nhóm ba ngành Quản trị kinh doanh (7340101 và 7340101A), Kinh doanh thương mại (7340121) và Tài chính - Ngân hàng (7340201 và 7340201A) đều có điểm chuẩn năm 2025 là 24,00 điểm THPT (Toán*1) hoặc 22,64 điểm (Toán*2/Tiếng Anh*2), 633,82 điểm ĐGNL ĐHQG-HCM, 83,74 điểm ĐGNL ĐHQG-HN (năm 2026 mã 7340101A và 7340201A đạt 86,11 điểm ĐGNL HN).",
       "keywords": "điểm chuẩn, quản trị kinh doanh, kinh doanh thương mại, tài chính ngân hàng, 24 điểm",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7340101/A, 7340121, 7340201/A"
     },
     {
       "doc_id": 75,
@@ -756,7 +830,8 @@
       "answer": "Ngành Kế toán (mã chuẩn 7340301 và mã đặc biệt 7340301A) cùng ngành Kiểm toán (7340302) có mức điểm chuẩn năm 2025 là 23,00 điểm THPT (Toán*1) hoặc 21,70 điểm (Toán*2/Tiếng Anh*2), 607,35 điểm ĐGNL ĐHQG-HCM, 80,11 điểm ĐGNL ĐHQG-HN (năm 2026 mã 7340301A đạt 83,89 điểm ĐGNL HN) và điều kiện học bạ Tiếng Anh từ 5,0.",
       "keywords": "điểm chuẩn, kế toán, kiểm toán, 7340301, 7340302, 23 điểm",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7340301/A (Kế toán) & 7340302 (Kiểm toán)"
     },
     {
       "doc_id": 76,
@@ -766,7 +841,8 @@
       "answer": "Ngành Ngôn ngữ Anh (mã 7220201, gồm 4 chuyên ngành: Biên - phiên dịch, Tiếng Anh du lịch, Giảng dạy Tiếng Anh, Song ngữ Anh - Trung) có điểm chuẩn năm 2025 là 25,00 điểm THPT (Toán*1) hoặc 23,58 điểm (hệ số 2), 666,21 điểm ĐGNL HCM và yêu cầu điểm điều kiện Tiếng Anh học bạ tối thiểu 7,0 (năm 2026 đạt 24,61 điểm tổ hợp TVA2 và 776,22 điểm ĐGNL HCM).",
       "keywords": "điểm chuẩn, ngôn ngữ anh, 7220201, tiếng anh 7.0, 25 điểm, 776.22",
       "source_title": "Thông báo điểm chuẩn trúng tuyển năm 2026 & Điểm chuẩn các năm NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-diem-chuan-trung-tuyen-nam-2026"
+      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-diem-chuan-trung-tuyen-nam-2026",
+      "source_reference": "Trang web Thông báo điểm chuẩn 2026 & Bảng điểm chuẩn 2025 – Dòng Mã ngành 7220201 (Ngôn ngữ Anh)"
     },
     {
       "doc_id": 77,
@@ -776,7 +852,8 @@
       "answer": "Năm 2025, hai chương trình đặc biệt Quản trị khách sạn (7810201A) và Quản trị dịch vụ du lịch lữ hành (7810103A) cùng đạt điểm chuẩn 25,00 điểm THPT (23,58 điểm hệ số 2) và 666,21 điểm ĐGNL HCM (điều kiện Tiếng Anh 5,0). Riêng chương trình song ngữ Pháp - Việt (7810103P) có điểm chuẩn là 23,00 điểm THPT và 607,35 điểm ĐGNL HCM.",
       "keywords": "điểm chuẩn, quản trị khách sạn, du lịch lữ hành, 7810201A, 7810103P, song ngữ Pháp Việt",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7810201A, 7810103A & 7810103P"
     },
     {
       "doc_id": 78,
@@ -786,7 +863,8 @@
       "answer": "Hai ngành Kỹ thuật ô tô (mã 7520130) và Kỹ thuật điện - điện tử (mã 7520201) thuộc nhóm kỹ thuật có mức điểm chuẩn năm 2025 là 21,50 điểm theo tổ hợp Toán*1 (20,28 điểm theo tổ hợp Toán*2), 567,64 điểm ĐGNL ĐHQG-HCM và 74,68 điểm ĐGNL ĐHQG-HN.",
       "keywords": "điểm chuẩn, kỹ thuật ô tô, kỹ thuật điện, 7520130, 7520201, 21.5 điểm",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7520130 (Kỹ thuật ô tô) & 7520201 (Kỹ thuật điện)"
     },
     {
       "doc_id": 79,
@@ -796,7 +874,8 @@
       "answer": "Ba ngành Kỹ thuật cơ khí (7520103), Kỹ thuật cơ điện tử - Hệ thống nhúng và IoT (7520114) và Kỹ thuật điều khiển và tự động hóa (7520216) đều có điểm chuẩn trúng tuyển năm 2025 là 21,00 điểm THPT (Toán*1) hoặc 19,81 điểm (Toán*2), 554,41 điểm ĐGNL ĐHQG-HCM và 72,87 điểm ĐGNL ĐHQG-HN.",
       "keywords": "điểm chuẩn, kỹ thuật cơ khí, cơ điện tử, IoT, tự động hóa, 21 điểm",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7520103, 7520114, 7520216"
     },
     {
       "doc_id": 80,
@@ -806,7 +885,8 @@
       "answer": "Năm 2025, ngành Công nghệ thực phẩm (7540101) và Kỹ thuật tàu thủy (7520122) có điểm chuẩn 20,50 điểm THPT (541,17 điểm ĐGNL HCM). Các ngành Công nghệ sinh học (7420201), Công nghệ chế biến thủy sản (7540105), Kỹ thuật xây dựng (7580201) cùng toàn bộ nhóm chương trình đặt hàng Minh Phú - NTU và Hải Vương - NTU có điểm chuẩn 20,00 điểm THPT (527,94 điểm ĐGNL HCM).",
       "keywords": "điểm chuẩn, công nghệ thực phẩm, công nghệ sinh học, thủy sản, Minh Phú NTU, 20 điểm",
       "source_title": "Điểm trúng tuyển các năm của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam"
+      "source_url": "https://tuyensinh.ntu.edu.vn/diem-trung-tuyen-cac-nam",
+      "source_reference": "Trang web Điểm trúng tuyển các năm – Bảng Điểm chuẩn năm 2025, dòng Mã ngành 7540101, 7520122, 7420201, 7540105, 7580201 & nhóm MP/HV"
     },
     {
       "doc_id": 81,
@@ -816,7 +896,8 @@
       "answer": "Theo Đề án tuyển sinh Trường Đại học Nha Trang, ngành Công nghệ thông tin đặc biệt (7480201A) xét 4 tổ hợp môn có Toán*2 và Ngữ văn kết hợp với 1 môn: Tin học, Vật lý, Công nghệ hoặc Tiếng Anh (có điều kiện Tiếng Anh). Riêng ngành Công nghệ thông tin Việt - Nhật (7480201B) mở rộng thêm tổ hợp thứ 5 gồm Toán*2, Ngữ văn và Tiếng Nhật.",
       "keywords": "tổ hợp xét tuyển, công nghệ thông tin đặc biệt, 7480201A, 7480201B, Toán nhân hệ số 2, Tin học",
       "source_title": "Tra cứu ngành & Tổ hợp xét tuyển Đại học - Tuyển sinh NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen"
+      "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen",
+      "source_reference": "Trang web Tra cứu ngành & Tổ hợp xét tuyển – Mục Khối Công nghệ thông tin, Mã ngành 7480201A & 7480201B"
     },
     {
       "doc_id": 82,
@@ -826,7 +907,8 @@
       "answer": "Cả ba chương trình đặc biệt Quản trị kinh doanh (7340101A), Kế toán (7340301A) và Tài chính - Ngân hàng (7340201A) đều áp dụng 4 tổ hợp xét tuyển chung gồm: (1) Toán*2, Ngữ văn, Tiếng Anh; (2) Toán*2, Ngữ văn, Giáo dục kinh tế và pháp luật; (3) Toán*2, Ngữ văn, Tin học; (4) Toán*2, Ngữ văn, Địa lý, kèm điều kiện điểm Tiếng Anh.",
       "keywords": "tổ hợp xét tuyển, quản trị kinh doanh, kế toán, tài chính ngân hàng, giáo dục kinh tế và pháp luật",
       "source_title": "Ngành nghề và chỉ tiêu tuyển sinh của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu"
+      "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu",
+      "source_reference": "Trang web Đề án Tuyển sinh / Ngành nghề và chỉ tiêu – Bảng Tổ hợp xét tuyển, Mã ngành 7340101A, 7340301A, 7340201A"
     },
     {
       "doc_id": 83,
@@ -836,7 +918,8 @@
       "answer": "Chương trình song ngữ Pháp - Việt ngành Quản trị dịch vụ du lịch và lữ hành (mã 7810103P) xét tuyển 5 tổ hợp môn: (1) Toán*2, Ngữ văn, Tiếng Anh; (2) Toán*2, Ngữ văn, Tiếng Pháp; (3) Toán*2, Ngữ văn, Giáo dục kinh tế và pháp luật; (4) Toán*2, Ngữ văn, Lịch sử; (5) Toán*2, Ngữ văn, Địa lý.",
       "keywords": "tổ hợp xét tuyển, du lịch lữ hành, song ngữ Pháp Việt, 7810103P, Tiếng Pháp",
       "source_title": "Tra cứu ngành & Tổ hợp xét tuyển Đại học - Tuyển sinh NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen"
+      "source_url": "https://tuyensinh.ntu.edu.vn/%C4%91ai-hoc/tra-cuu-nganh-to-hop-xet-tuyen",
+      "source_reference": "Trang web Tra cứu ngành & Tổ hợp xét tuyển – Mục Du lịch & Khách sạn, Mã ngành 7810103P (Song ngữ Pháp – Việt)"
     },
     {
       "doc_id": 84,
@@ -846,7 +929,8 @@
       "answer": "Các chương trình đặt hàng Công nghệ chế biến thủy sản (7540105MP, 7540105HV), Nuôi trồng thủy sản (7620301MP) và Công nghệ sinh học (7420201MP) xét 6 tổ hợp gồm: Toán-Văn-Anh-Sinh, Toán-Văn-Anh-Hóa, Toán*2-Văn-Sinh, Toán*2-Văn-Hóa, Toán*2-Văn-Công nghệ và Toán*2-Văn-Tiếng Anh. Riêng Cơ khí thủy sản thông minh (7520103MP) sử dụng các tổ hợp có Vật lý, Tin học, Công nghệ.",
       "keywords": "tổ hợp xét tuyển, Minh Phú NTU, Hải Vương NTU, sinh học, hóa học, cơ khí thủy sản thông minh",
       "source_title": "Ngành nghề và chỉ tiêu tuyển sinh của Trường Đại học Nha Trang",
-      "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu"
+      "source_url": "https://tuyensinh.ntu.edu.vn/de-an-tuyen-sinh/nganh-nghe-va-chi-tieu",
+      "source_reference": "Trang web Đề án Tuyển sinh / Ngành nghề và chỉ tiêu – Bảng Tổ hợp nhóm đặt hàng Minh Phú – NTU & Hải Vương – NTU (MP/HV)"
     },
     {
       "doc_id": 85,
@@ -856,7 +940,8 @@
       "answer": "Sau khi kết thúc đợt xét tuyển chính thức tháng 8/2026, Trường Đại học Nha Trang ban hành Thông báo xét tuyển bổ sung năm 2026 đối với các ngành/chương trình đào tạo còn chỉ tiêu (bao gồm một số ngành thuộc chương trình chuẩn và chương trình đặt hàng doanh nghiệp Minh Phú - NTU như Công nghệ sinh học, nhóm ngành Thủy sản).",
       "keywords": "xét tuyển bổ sung, năm 2026, còn chỉ tiêu, công nghệ sinh học",
       "source_title": "Thông báo xét tuyển bổ sung năm 2026 - Cổng Tuyển sinh NTU",
-      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-xet-tuyen-bo-sung-nam-2026"
+      "source_url": "https://tuyensinh.ntu.edu.vn/thong-bao/thong-bao-xet-tuyen-bo-sung-nam-2026",
+      "source_reference": "Trang web Thông báo xét tuyển bổ sung năm 2026 – Mục Danh mục ngành & chỉ tiêu xét tuyển bổ sung sau đợt tháng 8/2026"
     },
     {
       "doc_id": 86,
@@ -866,7 +951,8 @@
       "answer": "Theo Quyết định 1052/QĐ-ĐHNT ngày 17/07/2025, sinh viên xếp hạng học lực trung bình trở lên của học kỳ liền trước phải đăng ký tối thiểu 15 tín chỉ và tối đa 27 tín chỉ mỗi học kỳ chính (đối với CTĐT 4 năm) hoặc tối đa 32 tín chỉ (đối với CTĐT kỹ sư 4,5 năm và chương trình đặc biệt đặt hàng doanh nghiệp). Sinh viên học lực yếu kém chỉ được đăng ký tối thiểu 12 tín chỉ và tối đa 18 tín chỉ.",
       "keywords": "tín chỉ tối thiểu, tối đa, Quyết định 1052, 15 đến 27 tín chỉ, 32 tín chỉ, học lực yếu kém",
       "source_title": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) Quy chế đào tạo trình độ Đại học",
-      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf"
+      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38//245-Quyet%20dinh%201052%20(17-7-2025)%20ban%20hanh%20quy%20che%20dao%20tao%20trinh%20do%20dai%20hoc%20cua%20Truong%20DHNT.pdf",
+      "source_reference": "Quyết định 1052/QĐ-ĐHNT (17/07/2025) – Quy chế đào tạo trình độ đại học, Mục Đăng ký khối lượng học tập mỗi học kỳ [PDF – kiểm tra số Điều/trang]"
     },
     {
       "doc_id": 87,
@@ -876,7 +962,8 @@
       "answer": "Theo Quy chế đào tạo đại học Trường Đại học Nha Trang, sinh viên chỉ được dự thi giữa kỳ và cuối kỳ khi tham dự tối thiểu 80% số giờ học phần lý thuyết, 100% số giờ thực hành/thí nghiệm/thực tập và hoàn thành học phí đầy đủ. Việc rút bớt học phần đã đăng ký chỉ được chấp nhận trong 2 tuần đầu học kỳ chính (hoặc tuần đầu học kỳ phụ); quá hạn nếu bỏ học sẽ bị điểm 0.",
       "keywords": "điều kiện dự thi, 80% lý thuyết, 100% thực hành, rút bớt học phần, học kỳ chính",
       "source_title": "Quyết định 753/QĐ-ĐHNT Ban hành Quy chế đào tạo trình độ đại học NTU",
-      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20210813_Q%C4%90%20753%20vv%20ban%20h%C3%A0nh%20Quy%20ch%E1%BA%BF%20%C4%91%C3%A0o%20t%E1%BA%A1o_13_8_2021.pdf"
+      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20210813_Q%C4%90%20753%20vv%20ban%20h%C3%A0nh%20Quy%20ch%E1%BA%BF%20%C4%91%C3%A0o%20t%E1%BA%A1o_13_8_2021.pdf",
+      "source_reference": "Quyết định 753/QĐ-ĐHNT (13/08/2021) – Quy chế đào tạo trình độ đại học, Mục Rút bớt học phần & Điều kiện dự thi kết thúc học phần [PDF – kiểm tra số Điều/trang]"
     },
     {
       "doc_id": 88,
@@ -886,7 +973,8 @@
       "answer": "Theo Quyết định 1128/QĐ-ĐHNT, sinh viên khối không chuyên ngữ bắt buộc tích lũy 08 tín chỉ ngoại ngữ gồm 02 học phần (Ngoại ngữ A2.1–A2.2 cho nhóm ngành 1 hoặc B1.1–B1.2 cho nhóm ngành 2). Đánh giá quá trình chiếm 50% gồm kỹ năng Nghe (25%) và Nói (25%); thi kết thúc học phần chiếm 50% gồm Đọc (25%) và Viết (25%), yêu cầu hoàn thành tối thiểu 70% bài tập online để được dự thi.",
       "keywords": "học phần ngoại ngữ, 8 tín chỉ, A2.1, B1.1, đánh giá 4 kỹ năng, nghe nói đọc viết",
       "source_title": "Quyết định 1128/QĐ-ĐHNT Quy định đào tạo ngoại ngữ khối không chuyên ngữ",
-      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20180920_QD%201128_Quy%20dinh%20dao%20tao%20ngoai%20ngu%20khoi%20khong%20chuyen%20ngu.pdf"
+      "source_url": "https://pdtdaihoc.ntu.edu.vn/uploads/38/files/Van-Ban-Truong/20180920_QD%201128_Quy%20dinh%20dao%20tao%20ngoai%20ngu%20khoi%20khong%20chuyen%20ngu.pdf",
+      "source_reference": "Quyết định 1128/QĐ-ĐHNT (20/09/2018) – Quy định đào tạo ngoại ngữ khối không chuyên ngữ, Mục Chương trình & Đánh giá học phần [PDF – kiểm tra số Điều/trang]"
     },
     {
       "doc_id": 89,
@@ -896,7 +984,8 @@
       "answer": "Hệ thống Ký túc xá ĐH Nha Trang gồm 8 tòa nhà K1–K8 với 405 phòng khép kín (hơn 2.682 chỗ ở), trong đó khu trung tâm K2–K5 kiểm soát ra vào bằng thẻ từ và nhận dạng, riêng K1 cao cấp có máy lạnh, tivi, máy nước nóng. Theo Nội quy KTX, giờ mở cửa là 5h30 và đóng cửa lúc 23h00, cấm nấu ăn trong phòng, cấm rượu bia, đánh bài và hút thuốc trong khuôn viên KTX.",
       "keywords": "nội quy ký túc xá, giờ đóng cửa 23h00, thẻ từ, K1 cao cấp, 405 phòng, cấm nấu ăn",
       "source_title": "Nội quy Ký túc xá & Hệ thống KTX - Trung tâm Phục vụ Trường học NTU",
-      "source_url": "https://trungtampvth.ntu.edu.vn/uploads/44/files/Documents/KTX/Noi%20quy%20KTX.pdf"
+      "source_url": "https://trungtampvth.ntu.edu.vn/uploads/44/files/Documents/KTX/Noi%20quy%20KTX.pdf",
+      "source_reference": "Nội quy Ký túc xá (Noi quy KTX.pdf) & Trang Hệ thống KTX (trungtampvth.ntu.edu.vn) – Mục Quy mô K1–K8, Giờ đóng/mở cửa & Hành vi bị cấm [PDF – kiểm tra số Điều/trang]"
     },
     {
       "doc_id": 90,
@@ -906,7 +995,8 @@
       "answer": "Nhà trường thực hiện chế độ miễn giảm học phí và hỗ trợ chi phí học tập cập nhật theo Nghị định 238/2025/NĐ-CP và quy định mức Học bổng Khuyến khích học tập tại QĐ 317/QĐ-ĐHNT. Mỗi học kỳ, trường chi trả hơn 6 tỷ đồng học bổng khuyến khích học tập cho hơn 1.000 sinh viên đạt kết quả học tập và rèn luyện cao, cùng hơn 800 triệu đồng miễn giảm học phí và trợ cấp xã hội cho sinh viên chính sách.",
       "keywords": "Nghị định 238/2025, học bổng khuyến khích học tập, Quyết định 317, trợ cấp xã hội, miễn giảm học phí",
       "source_title": "Diễn đàn đối thoại chính sách hỗ trợ sinh viên & QĐ 317/QĐ-ĐHNT",
-      "source_url": "https://ntu.edu.vn/tin-tuc/dien-dan-doi-thoai-chinh-sach-ho-tro-sinh-vien-tai-truong-dai-hoc-nha-trang"
+      "source_url": "https://ntu.edu.vn/tin-tuc/dien-dan-doi-thoai-chinh-sach-ho-tro-sinh-vien-tai-truong-dai-hoc-nha-trang",
+      "source_reference": "Trang tin Diễn đàn đối thoại chính sách hỗ trợ sinh viên (ntu.edu.vn) & QĐ 317/QĐ-ĐHNT – Mục Chế độ miễn giảm học phí NĐ 238/2025 & Quỹ HBKKHT"
     }
   ],
   "test_queries": [

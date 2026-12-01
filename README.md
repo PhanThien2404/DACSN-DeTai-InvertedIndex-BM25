@@ -10,6 +10,7 @@
 
 ```text
 DACSN_DeTai_InvertedIndex_BM25/
+├── .gitignore                  # Loại trừ __pycache__/, *.pyc và các tệp tạm khỏi kho lưu trữ Git
 ├── preprocessor.py             # Module 1: Tiền xử lý văn bản tiếng Việt (Normalization, Word Segmentation, Stopwords)
 ├── inverted_index.py           # Module 2: Cấu trúc dữ liệu Chỉ mục ngược (InvertedIndex tự cài bằng bảng băm)
 ├── ranker.py                   # Module 3: Bộ xếp hạng TFIDFRanker và BM25Ranker (tự cài công thức toán học + Min-Heap)
@@ -19,7 +20,7 @@ DACSN_DeTai_InvertedIndex_BM25/
 ├── experiments_tuan4.py        # Thực nghiệm Tuần 4: Khảo sát index_field, lưới (k1, b), khác biệt xếp hạng & tốc độ (ms)
 ├── faq_data_Tuan3.json         # Bộ dữ liệu Tuần 3 (60 tài liệu gốc & 120 truy vấn)
 ├── test_queries_Tuan3.json     # Tập 120 câu hỏi kiểm thử (60 từ Bạn học + 60 từ GenAI)
-├── faq_data_Tuan4.json         # Bộ dữ liệu Tuần 4 (60 gốc + 30 tài liệu gây nhiễu cùng chủ đề = 90 Docs, có URL cụ thể)
+├── faq_data_Tuan4.json         # Bộ dữ liệu Tuần 4 (60 gốc + 30 gây nhiễu = 90 Docs, có URL & mục đối chiếu văn bản gốc)
 └── README.md                   # Tài liệu hướng dẫn cài đặt và chạy thực nghiệm
 ```
 

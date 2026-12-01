@@ -1,0 +1,22 @@
+# Python bytecode & cache (loại bỏ __pycache__ khỏi repo)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Môi trường ảo (Virtual environments)
+venv/
+.venv/
+env/
+ENV/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File tạm hệ điều hành & Microsoft Office
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
