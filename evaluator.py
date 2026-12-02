@@ -14,7 +14,7 @@ class Evaluator:
     Lớp tự cài đặt hai độ đo chuẩn trong Truy hồi thông tin (Information Retrieval):
       - Recall@k: Tỷ lệ câu truy vấn mà tài liệu đúng nằm trong Top-k kết quả đầu tiên.
       - MRR (Mean Reciprocal Rank): Trung bình nghịch đảo thứ hạng của tài liệu đúng.
-    Bổ sung Tuần 4:
+    Bổ sung Tuần 4 - 5:
       - Đo thời gian truy vấn trung bình (ms/query).
       - Thống kê số truy vấn hai thuật toán xếp hạng khác nhau (Top-1, Top-k, thứ hạng đích).
     """
@@ -91,7 +91,7 @@ class Evaluator:
         - include_preprocessing=True: đo trọn gói (tiền xử lý câu hỏi + tra Inverted Index + xếp hạng).
         - include_preprocessing=False: đo thuần tốc độ truy vấn & xếp hạng trên token đã tiền xử lý.
         """
-        if not test_queries:
+        if not test_queries or repeats <= 0:
             return 0.0
 
         if include_preprocessing:
@@ -118,7 +118,9 @@ class Evaluator:
         ranker_a: Any,
         ranker_b: Any,
         test_queries: List[Dict[str, Any]],
-        top_k: int = 5
+        top_k: int = 5,
+        name_a: str = "TF-IDF",
+        name_b: str = "BM25"
     ) -> Dict[str, Any]:
         """
         So sánh chi tiết sự khác biệt xếp hạng giữa hai thuật toán (ví dụ: TF-IDF vs BM25):
@@ -167,10 +169,10 @@ class Evaluator:
                 b_wins = (rank_b > 0 and (rank_a == 0 or rank_b < rank_a))
                 if b_wins:
                     b_better += 1
-                    winner = "BM25"
+                    winner = name_b
                 elif a_wins:
                     a_better += 1
-                    winner = "TF-IDF"
+                    winner = name_a
                 else:
                     winner = "Tie"
 
